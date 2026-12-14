@@ -1,7 +1,7 @@
 # Clasificador de correos en cascada
 
 - **Autora:** Isnaelys Temerez Rodriguez
-- **Carrera:** Informática
+- **Carrera:** Ingeniería Informática
 - **Año:** 3er año
 - **Asignatura:** Introducción a la IA
 
