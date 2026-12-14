@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clasificador de correos</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header><h1>Clasificador de correos</h1></header>
+  <nav>
+    <button type="button" data-vista="clasificar" class="activa">Clasificar</button>
+    <button type="button" data-vista="metricas">Métricas</button>
+    <button type="button" data-vista="matrices">Matrices</button>
+  </nav>
+  <main>
+    <p id="aviso" role="alert" hidden></p>
+    <section id="clasificar">
+      <form id="formulario">
+        <label for="texto">Escribe o pega el correo
+          <textarea id="texto" rows="5" maxlength="5000" placeholder="Ejemplo: Gana dinero desde casa sin esfuerzo"></textarea>
+        </label>
+        <div class="ejemplos" aria-label="Ejemplos"></div>
+        <button type="submit" id="enviar">Clasificar</button>
+      </form>
+      <p id="error" role="alert"></p>
+      <div id="resultado" hidden></div>
+    </section>
+    <section id="metricas" hidden></section>
+    <section id="matrices" hidden></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

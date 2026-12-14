@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clasificador de correos</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header><h1>Clasificador de correos</h1></header>
+  <nav>
+    <button type="button" data-vista="clasificar" class="activa">Clasificar</button>
+    <button type="button" data-vista="metricas">Métricas</button>
+    <button type="button" data-vista="matrices">Matrices</button>
+  </nav>
+  <main>
+    <section id="clasificar">
+      <form id="formulario" novalidate></form>
+      <p id="resultado" role="status"></p>
+    </section>
+    <section id="metricas" hidden></section>
+    <section id="matrices" hidden></section>
+  </main>
+  <script src="modelo.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

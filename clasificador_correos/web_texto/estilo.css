@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f3edfb; color: #1d2433; }
+header { background: #7b4fc9; color: #fff; padding: 14px 16px; }
+h1 { margin: 0; font-size: 1.25rem; }
+h2 { font-size: 1rem; margin: 22px 0 8px; }
+nav { display: flex; background: #fff; border-bottom: 1px solid #d8dde8; }
+nav button { flex: 1; padding: 13px 4px; border: 0; background: none; font: inherit; color: inherit; border-bottom: 3px solid transparent; cursor: pointer; }
+nav button.activa { border-bottom-color: #7b4fc9; font-weight: 600; }
+main { max-width: 680px; margin: auto; padding: 16px; }
+label { display: block; margin-bottom: 10px; font-size: .95rem; }
+textarea { width: 100%; margin-top: 6px; padding: 11px; font: inherit; border: 1px solid #b9c1d1; border-radius: 8px; background: #fff; color: inherit; resize: vertical; }
+.ejemplos { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.ejemplos button { padding: 6px 10px; font: inherit; font-size: .85rem; color: #7b4fc9; background: #fff; border: 1px solid #b9c1d1; border-radius: 999px; cursor: pointer; }
+#enviar { width: 100%; padding: 13px; font: inherit; font-weight: 600; color: #fff; background: #7b4fc9; border: 0; border-radius: 8px; cursor: pointer; }
+#enviar:disabled { opacity: .6; cursor: wait; }
+#error, #aviso { color: #b3261e; margin: 10px 0 0; }
+#aviso { padding: 12px; background: #fde4e2; border-radius: 8px; }
+.veredicto { margin-top: 16px; padding: 16px; border-radius: 8px; text-align: center; font-size: 1.15rem; font-weight: 600; }
+.veredicto.spam { background: #fde4e2; color: #8c1d18; }
+.veredicto.ham { background: #e0f2e5; color: #14532d; }
+.veredicto small { display: block; margin-top: 4px; font-size: .85rem; font-weight: 400; }
+.tabla { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: #fff; font-size: .85rem; }
+th, td { border: 1px solid #d9c8f2; padding: 7px 5px; text-align: center; }
+td.izq, th.izq { text-align: left; }
+.palabras { margin: 6px 0; font-size: .9rem; }
+.palabras b { font-weight: 600; }
+.nota { font-size: .85rem; color: #4a5568; }
